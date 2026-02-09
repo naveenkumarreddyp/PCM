@@ -1,0 +1,165 @@
+[
+    {
+        "name": "Admin User",
+        "email": "admin@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "ADMIN"
+    },
+    {
+        "name": "Marketing Manager",
+        "email": "marketing@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "MARKETING_MANAGER"
+    },
+    {
+        "name": "AP State Manager",
+        "email": "sm.ap@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "STATE_MANAGER",
+        "stateCode": "AP"
+    },
+    {
+        "name": "Annamayya DM",
+        "email": "dm.annamayya@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Annamayya"
+    },
+    {
+        "name": "Anantapur DM",
+        "email": "dm.anantapur@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Anantapur"
+    },
+    {
+        "name": "Bapatla DM",
+        "email": "dm.bapatla@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Bapatla"
+    },
+    {
+        "name": "Chittoor DM",
+        "email": "dm.chittoor@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Chittoor"
+    },
+    {
+        "name": "East Godavari DM",
+        "email": "dm.eastgodavari@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "East Godavari"
+    },
+    {
+        "name": "Eluru DM",
+        "email": "dm.eluru@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Eluru"
+    },
+    {
+        "name": "Guntur DM",
+        "email": "dm.guntur@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Guntur"
+    },
+    {
+        "name": "Kadapa DM",
+        "email": "dm.kadapa@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Kadapa"
+    },
+    {
+        "name": "Kakinada DM",
+        "email": "dm.kakinada@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Kakinada"
+    },
+    {
+        "name": "Krishna DM",
+        "email": "dm.krishna@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Krishna"
+    },
+    {
+        "name": "Kurnool DM",
+        "email": "dm.kurnool@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Kurnool"
+    },
+    {
+        "name": "Nellore DM",
+        "email": "dm.nellore@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Sri Potti Sriramulu Nellore"
+    },
+    {
+        "name": "Prakasam DM",
+        "email": "dm.prakasam@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Prakasam"
+    },
+    {
+        "name": "Srikakulam DM",
+        "email": "dm.srikakulam@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Srikakulam"
+    },
+    {
+        "name": "Tirupati DM",
+        "email": "dm.tirupati@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Tirupati"
+    },
+    {
+        "name": "Visakhapatnam DM",
+        "email": "dm.vizag@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Visakhapatnam"
+    },
+    {
+        "name": "Vizianagaram DM",
+        "email": "dm.vizianagaram@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "Vizianagaram"
+    },
+    {
+        "name": "West Godavari DM",
+        "email": "dm.westgodavari@amaragriscience.com",
+        "password": "Pass@12345",
+        "role": "DISTRICT_MANAGER",
+        "stateCode": "AP",
+        "district": "West Godavari"
+    }
+]

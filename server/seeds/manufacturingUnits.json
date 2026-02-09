@@ -1,0 +1,30 @@
+[
+    {
+        "name": "AgroMax Pesticide Pvt Ltd",
+        "address": "Plot 45, Industrial Estate, Ankleshwar",
+        "licenceNo": "GJ/PEST/2024/001",
+        "licenceValidUntil": "2027-03-31",
+        "licensingAuthority": "Gujarat APMC"
+    },
+    {
+        "name": "BioShield Chemicals Ltd",
+        "address": "MIDC Area, Pune",
+        "licenceNo": "MH/PEST/2024/002",
+        "licenceValidUntil": "2026-12-31",
+        "licensingAuthority": "Maharashtra Agriculture Department"
+    },
+    {
+        "name": "CropGuard Industries",
+        "address": "RIICO Industrial Area, Jaipur",
+        "licenceNo": "RJ/PEST/2024/003",
+        "licenceValidUntil": "2027-06-30",
+        "licensingAuthority": "Rajasthan APMC"
+    },
+    {
+        "name": "GreenShield Formulations",
+        "address": "UPSIDC, Lucknow",
+        "licenceNo": "UP/PEST/2024/004",
+        "licenceValidUntil": "2026-09-15",
+        "licensingAuthority": "UP Agriculture Department"
+    }
+]

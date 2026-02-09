@@ -1,0 +1,90 @@
+[
+    {
+        "serialNo": 1,
+        "productRangeDescription": "Insecticides",
+        "name": "Amar Agri Science Pvt Ltd - Hyderabad Unit",
+        "address": "Plot No. 45, IDA Jeedimetla, Hyderabad - 500055, Telangana",
+        "licenseNo": "TG/37/MFG/PM/2018/001",
+        "dateOfIssue": "2018-03-15",
+        "validUpto": "2028-03-14",
+        "licensingAuthority": "Commissioner of Agriculture, Govt. of Telangana, Hyderabad",
+        "isOwnUnit": true
+    },
+    {
+        "serialNo": 2,
+        "productRangeDescription": "Herbicides & Fungicides",
+        "name": "Amar Agri Science Pvt Ltd - Nellore Unit",
+        "address": "Plot No. 56, APIIC Industrial Estate, Sri Potti Sriramulu Nellore - 524004, Andhra Pradesh",
+        "licenseNo": "AP/37/MFG/PM/2021/089",
+        "dateOfIssue": "2021-08-25",
+        "validUpto": "2028-08-24",
+        "licensingAuthority": "Commissioner of Agriculture, Govt. of Andhra Pradesh, Guntur",
+        "isOwnUnit": true
+    },
+    {
+        "serialNo": 3,
+        "productRangeDescription": "Bio Pesticides",
+        "name": "Syngenta India Limited",
+        "address": "Plot No. 3301, GIDC Estate, Ankleshwar, Dist Bharuch, Gujarat - 393002",
+        "licenseNo": "GJ/MFG/244",
+        "dateOfIssue": "1984-12-18",
+        "validUpto": "2027-12-31",
+        "licensingAuthority": "Deputy Director of Agriculture (Pesticide), Gandhinagar, Gujarat State",
+        "isOwnUnit": false
+    },
+    {
+        "serialNo": 4,
+        "productRangeDescription": "Plant Growth Regulators",
+        "name": "BASF India Limited",
+        "address": "Plot No. 2808, GIDC Estate, Ankleshwar, Dist Bharuch, Gujarat - 393002",
+        "licenseNo": "GJ/MFG/374",
+        "dateOfIssue": "1996-09-19",
+        "validUpto": "2027-12-31",
+        "licensingAuthority": "Deputy Director of Agriculture (Pesticide), Gandhinagar, Gujarat State",
+        "isOwnUnit": false
+    },
+    {
+        "serialNo": 5,
+        "productRangeDescription": "Agrochemicals - General",
+        "name": "UPL Limited",
+        "address": "Uniphos House, Madhu Park, 11th Road, Khar (West), Mumbai - 400052",
+        "licenseNo": "MH/MFG/892",
+        "dateOfIssue": "2010-06-15",
+        "validUpto": "2027-06-14",
+        "licensingAuthority": "Commissioner of Agriculture, Maharashtra State",
+        "isOwnUnit": false
+    },
+    {
+        "serialNo": 6,
+        "productRangeDescription": "Specialty Chemicals",
+        "name": "Rallis India Limited",
+        "address": "Rallis India Bhavan, 23/A, Nathalal Parekh Marg, Mahalaxmi, Mumbai - 400034",
+        "licenseNo": "MH/MFG/456",
+        "dateOfIssue": "2005-03-20",
+        "validUpto": "2026-03-19",
+        "licensingAuthority": "Commissioner of Agriculture, Maharashtra State",
+        "isOwnUnit": false
+    },
+    {
+        "serialNo": 7,
+        "productRangeDescription": "Seed Treatment Products",
+        "name": "Bayer CropScience Limited",
+        "address": "Bayer House, Central Avenue, Hiranandani Estate, Thane (West) - 400607",
+        "licenseNo": "MH/MFG/789",
+        "dateOfIssue": "2008-11-10",
+        "validUpto": "2028-11-09",
+        "licensingAuthority": "Commissioner of Agriculture, Maharashtra State",
+        "isOwnUnit": false
+    },
+    {
+        "serialNo": 8,
+        "productRangeDescription": "Micronutrients",
+        "name": "Coromandel International Limited",
+        "address": "Coromandel House, 1-2-10, Sardar Patel Road, Secunderabad - 500003",
+        "licenseNo": "TG/MFG/321",
+        "dateOfIssue": "2015-07-22",
+        "validUpto": "2027-07-21",
+        "licensingAuthority": "Commissioner of Agriculture, Govt. of Telangana, Hyderabad",
+        "isOwnUnit": false
+    }
+]

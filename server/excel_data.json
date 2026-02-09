@@ -1,0 +1,147 @@
+[
+  [
+    "SI. No.",
+    "Name of the Insecticide\r\n(Mention Trade Name, if any, in parenthesis)",
+    "Address of the manufacturing Premises",
+    "Licence No.",
+    "Date of Issue",
+    "valid upto",
+    "Name & Address of Licencing Authority"
+  ],
+  [
+    1,
+    "Products SL. No: 1",
+    "Natco Pharma Limited\r\nPlot No. 29, sy. No. 56 P & OP,APIIC Industrial Park, thivaram (V), Ojili (Md),\r\nNellore Dt.",
+    "NLR/37/OMM/PM/2020/7768",
+    44125,
+    "N.A.",
+    "commissioner of Agriculture Andhra Pradesh, Guntur"
+  ],
+  [
+    2,
+    "Products SL. No.: 2-4 Listed below",
+    "Nichino India Private Limited -24/25, APIE, Balanagar,Hyderabad -500037, Telangana",
+    "36/TSIML/2017",
+    28202,
+    44995,
+    "Commissioner of griculture, ovt. of Telangana"
+  ],
+  [
+    3,
+    "Products Sl. No. 5-7 Listed below",
+    "Crystal Crop Protection Ltd. Lane 3, Phase -Il, SIDCO, Industrial Complex, Bari, Brahmana, Jammu",
+    "26/M-PVT-20",
+    38510,
+    44531,
+    "Plant Protection Officer, Directorate of Agriculture(J&K)"
+  ],
+  [
+    4,
+    "Products Sl. No. 8 Listed below",
+    "TGC Biotech Private Limited. Sy. No. 494, 495, 496 & 500, Kolthur (V), Shamirpet (M), Medchal — Malkajgiri (D) Telangana State",
+    "81/TSIML/2021",
+    44326,
+    45003,
+    "Commissioner of Agriculture, Govt. of Telangana"
+  ],
+  [],
+  [
+    "SL.No.",
+    "Common Name of the Insecticide (Mention Trade Name if any Parenthesis)\r\n",
+    "CIB Registration No. and Date of Issue\r\n",
+    "Mfg. Lic. No. & Date of Issue",
+    "Name of Taluka & District"
+  ],
+  [
+    "List of products manufactured and marketed by M/S. Natco Pharma Limited",
+    null,
+    null,
+    null,
+    "All Taluka and District of Karnataka\r\n"
+  ],
+  [
+    1,
+    "Thiamethoxam 30% FS NA EW",
+    "CIR-167884/2019-Thiamethoxam (FS) (409)-2094 & 21-10-2020",
+    "NLR/37/COMM/PM/2020 /7768 & 21-10-2020"
+  ],
+  [
+    "List of products manufactured by M/S. Nichino India Private Limited and marketed by M/S. Natco Pharma Limited"
+  ],
+  [
+    2,
+    "Thiamethoxam 25% WG (Natjewel)",
+    "CIR-41,901/2003 -Thiamethoxam (WG) (225) -32 & 17-01-2003",
+    "036/TS-lML/2017 & 1803-1977"
+  ],
+  [
+    3,
+    "Thiamethoxam 30% FS (NATJEWEL FS)",
+    "CIR-110858/2013 -Thiamethoxam (FS) (343) 42 & 20-12-2013",
+    "036/TS-lML/2017 & 1803-1977"
+  ],
+  [
+    4,
+    "Fipronil 5% SC (Natmust)",
+    "CIR-60703/2008 -Fipronil (SC) (292) 238",
+    "036/TS-lML/2017 & 1803-1977"
+  ],
+  [
+    "List of products manufactured by M/S. Crystal Crop Protection Limited and marketed by M/S. Natco Pharma Limited"
+  ],
+  [
+    5,
+    "Azoxystrobin 11% + Tebuconazole 18.3% w/w SC (Natcore)",
+    "CIR-137559/2017 - Azoxystrobin + Tebuconazole (SC) (374) -16 & 24-042017",
+    "JIM-PVT-20 & 07-062005"
+  ],
+  [
+    6,
+    "Metribuzin 70% WP (Natbuzin)",
+    "CIR-26,914/97 / Metribuzin (WP)-24 & 19-09-1997",
+    "JIM-PVT-20 & 07-062005"
+  ],
+  [
+    7,
+    "Emamectin Benzoate 5% SG (Natzoate)",
+    "CIR-891/2008 (293) -Emamectin Benzoate (SG) -05 & 17-11-2008",
+    "J/M-PVT-20 & 07-062005"
+  ],
+  [
+    "List of products manufactured by M/S. ATGC Biotech Private Limited and marketed by M/S. Natco Pharma Limited"
+  ],
+  [
+    8,
+    "Gossyplure wax formulation (NATMATE PBW)",
+    "CIR-100018/2021 (424) - Gossyplure wax formulation -1",
+    "081/TS-lML/2021 & 10.05.2021"
+  ],
+  [],
+  [],
+  [],
+  [
+    "Sl. No.",
+    "Name of distributor (s)",
+    "Complete Address, phone No. & Email of the distributor (s)",
+    "License number and date w.r.t. distribution of above insecticides",
+    "Date of validity of the licence",
+    "Complete address of the premises, where the distributor is stocking insecticides"
+  ],
+  [
+    1,
+    "Shivu Agro Chemicals",
+    "Doller Circle Khata No. 672, 2/1 Main road, Dharmapura, Hiriyur Tq, Chitradurga Dist",
+    "ADA/13/FE19-2037998/20202021",
+    "06.09.2025",
+    "Doller Circle Khata No. 672, 2/1 Main road, Dharmapura, Hiriyur Tq, Chitradurga Dist"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+]
